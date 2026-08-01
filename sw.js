@@ -1,8 +1,8 @@
 /* Marijos puslapis — service worker
    Offline-first for the local app shell; runtime-caches Google Fonts.
-   Bump CACHE_VERSION whenever hunt.html or the icons change. */
+   Bump CACHE_VERSION whenever index.html or the icons change. */
 
-const CACHE_VERSION = "marija-v5";
+const CACHE_VERSION = "marija-v7";
 const CORE_CACHE = `${CACHE_VERSION}-core`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
@@ -10,7 +10,7 @@ const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 // service worker scope (the folder sw.js is served from).
 const CORE_ASSETS = [
   "./",
-  "./hunt.html",
+  "./index.html",
   "./manifest.webmanifest",
   "./assets/sea_side_web.jpg",
   "./icons/icon-192.png",
@@ -55,11 +55,11 @@ self.addEventListener("fetch", (event) => {
       fetch(req)
         .then((res) => {
           const copy = res.clone();
-          caches.open(CORE_CACHE).then((c) => c.put("./hunt.html", copy));
+          caches.open(CORE_CACHE).then((c) => c.put("./index.html", copy));
           return res;
         })
         .catch(() =>
-          caches.match(req).then((r) => r || caches.match("./hunt.html"))
+          caches.match(req).then((r) => r || caches.match("./index.html"))
         )
     );
     return;
