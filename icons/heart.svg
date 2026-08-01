@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Širdis">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe3ee"/>
+      <stop offset="1" stop-color="#ffc2da"/>
+    </linearGradient>
+    <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff6f9c"/>
+      <stop offset="1" stop-color="#e23e6d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <path fill="url(#hg)" d="M256 438C112 340 64 254 64 186c0-58 44-102 100-102 37 0 68 19 92 55 24-36 55-55 92-55 56 0 100 44 100 102 0 68-48 154-192 252z"/>
+</svg>
